@@ -20,10 +20,10 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 'Hanken Grotesk',system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
 h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
-h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(30px,3.8vw,42px)}h3{font-size:20px;line-height:1.3}
+h1{font-size:clamp(34px,5.4vw,60px)}h2{font-size:clamp(26px,3.6vw,40px)}h3{font-size:20px;line-height:1.3}
 a{color:inherit}
 .in{max-width:1160px;margin:auto;padding:0 20px}
-.band{padding:clamp(56px,8vw,96px) 0}
+.band{padding:clamp(32px,6vw,76px) 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:10px;background:var(--sig);color:#fff;font:600 17px 'Hanken Grotesk',system-ui,sans-serif;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--ink)}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
@@ -52,7 +52,7 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
 
 <main id="top">
 <style>
-.hero{padding:clamp(32px,5vw,64px) 0 clamp(48px,7vw,88px)}
+.hero{padding:clamp(24px,5vw,56px) 0 clamp(28px,6vw,72px)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hero .lead{font-size:20px;line-height:1.5;margin:22px 0 28px;max-width:32em}
 .ph{text-align:center}
@@ -64,7 +64,9 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
 .open{display:grid;place-items:center;min-height:46px;margin-top:16px;border-radius:12px;background:var(--sig);color:#fff;font-weight:600;text-decoration:none;animation:pop .45s 3.4s backwards}.open:hover{background:var(--ink)}
 @keyframes pop{from{opacity:0;transform:translateY(16px) scale(.94)}}
 .fine{font-size:14px;color:var(--soft)}
-@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr);gap:24px}.hero .lead{font-size:18px;margin:12px 0 18px}
+.scr{width:min(100%,400px);min-height:0;padding:12px 12px 14px;border-width:5px;border-radius:26px;margin-bottom:8px;box-shadow:none}.scr .top{padding-bottom:8px;margin-bottom:10px}.scr .top br{display:none}.scr .top b{font-size:15px;margin-right:6px}
+.bub{padding:10px 14px;margin-top:8px}.bub p{margin-top:5px;font-size:16px}.open{display:none}}
 </style>
 <section class="hero"><div class="in">
   <div>
@@ -114,8 +116,7 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
 .row small{grid-column:1/-1;font-size:14px;color:var(--soft)}.row small.late{color:#b3261e;font-weight:600}
 .kept details{margin-top:16px;border:0;border-top:1px solid var(--line);border-radius:0}.kept summary{display:flex;justify-content:space-between;padding:16px 4px 4px 0;font-weight:600}
 .fine.under{margin-top:14px}
-#get dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;margin:44px 0 0}#get dt{font-weight:600;font-size:20px}#get dd{margin:4px 0 0;color:var(--soft)}
-@media(max-width:860px){.dash,#get dl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.dash{grid-template-columns:minmax(0,1fr);gap:12px}.lede{margin-top:8px;font-size:17px}.seg{margin:16px 0 12px}.mon{height:104px;margin-top:14px}.kept h3{margin-top:8px}.kept details{margin-top:10px}.kept summary{padding-top:12px}.dash>div:last-child{gap:8px}.dash>div:last-child summary{padding-top:12px;padding-bottom:12px}}
 @media(max-width:400px){.card{padding:18px}.dash>div:last-child summary{padding:15px 16px}.more{padding:0 16px 18px}}
 </style>
 <section class="band" id="get"><div class="in">
@@ -124,14 +125,17 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
   <div class="seg" id="biz" role="group" aria-label="Pick a business"></div>
   <div class="dash" id="dash"></div>
   <p class="fine under">Made-up businesses with sample numbers. Yours would show what matters to you.</p>
-  <dl>
-    <div><dt>A Monday morning summary</dt><dd>A short text or email that tells you what changed and what needs attention.</dd></div>
-    <div><dt>A heads-up when something's off</dt><dd>Know about a cost that jumps or a bill that's late before it becomes a bigger problem.</dd></div>
-  </dl>
 </div></section>
 
 <style>
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:center;margin-top:36px}
+.fold{border:1.5px solid var(--line);border-radius:18px;padding:0 20px}
+.fold>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;cursor:pointer;list-style:none}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary h2{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+.fold>summary::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.fold[open]>summary::after{transform:rotate(225deg)}
+.fold .lede{margin-top:0}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,6vw,80px);align-items:center;margin:20px 0 24px}
 .calc label{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-weight:600}
 .calc output{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
 .calc input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:4px 0 22px;background:none;cursor:pointer}
@@ -139,13 +143,13 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
 .calc input::-moz-range-track{height:10px;border-radius:5px;background:#d9e8e2}.calc input::-moz-range-progress{height:10px;border-radius:5px;background:var(--sig)}
 .calc input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-11px;border:4px solid #fff;border-radius:50%;background:var(--sig);box-shadow:0 1px 6px #0f2a2366}
 .calc input::-moz-range-thumb{width:24px;height:24px;border:4px solid #fff;border-radius:50%;background:var(--sig);box-shadow:0 1px 6px #0f2a2366}
-.res p{font-size:20px}.res .big{font-size:clamp(104px,19vw,190px);font-weight:800;letter-spacing:-.06em;line-height:.95;color:var(--sig);margin:4px 0 6px -4px;font-variant-numeric:tabular-nums}
+.res p{font-size:20px}.res .big{font-size:clamp(76px,13vw,140px);font-weight:800;letter-spacing:-.06em;line-height:.95;color:var(--sig);margin:4px 0 6px -4px;font-variant-numeric:tabular-nums}
 .res .bar{height:16px;border-radius:8px;background:#d9e8e2;overflow:hidden;margin:18px 0 16px}.res .bar i{display:block;height:100%;background:var(--sig)}
 .res.neg .big{color:var(--ink)}
 @media(max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="margin"><div class="in">
-  <h2>What do you keep from every $100?</h2>
+  <details class="fold"><summary><h2>Try it: what do you keep from every $100?</h2></summary>
   <p class="lede">That's your profit margin. Slide in a typical month and see yours.</p>
   <div class="calc">
     <div>
@@ -161,6 +165,7 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
       <span id="r4"></span>
     </div>
   </div>
+  </details>
 </div></section>
 
 <style>
@@ -169,14 +174,14 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
 #how li{counter-increment:s;border-top:3px solid var(--sig);padding-top:18px}
 #how li::before{content:counter(s);display:block;font-weight:800;font-size:44px;line-height:1;margin-bottom:14px;color:var(--sig)}
 #how li p{margin-top:8px;color:var(--soft)}
-@media(max-width:760px){#how ol{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){#how ol{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:18px}#how li{display:grid;grid-template-columns:40px minmax(0,1fr);border-top:0;padding-top:0}#how li::before{grid-row:1/3;font-size:32px;margin:0}#how li p{margin-top:2px}}
 </style>
 <section class="band" id="how"><div class="in">
   <h2>How it works</h2>
   <ol>
-    <li><h3>We talk about your business</h3><p>Tell us what you wish you knew each week and where your numbers live today, even if that's a shoebox of receipts.</p></li>
-    <li><h3>We build your page</h3><p>We connect tools you already use, such as QuickBooks, Square, Shopify or a spreadsheet, and check the numbers with you.</p></li>
-    <li><h3>You check your phone</h3><p>Open your page any time. If we look after it for you, the highlights come to you every Monday morning.</p></li>
+    <li><h3>We talk about your business</h3><p>Tell us what you wish you knew each week.</p></li>
+    <li><h3>We build your page</h3><p>We connect QuickBooks, Square, Shopify or a spreadsheet.</p></li>
+    <li><h3>You check your phone</h3><p>Your numbers are there any time you want them.</p></li>
   </ol>
 </div></section>
 
@@ -185,27 +190,26 @@ header nav{display:flex;gap:26px}header nav a{text-decoration:none;font-weight:5
 .two article{border:1.5px solid var(--line);border-radius:18px;padding:28px}
 .two article:last-child{border:2px solid var(--sig)}
 .two h3{font-size:26px;font-weight:800;letter-spacing:-.02em}.two p{margin-top:8px}
-.two ul{margin:18px 0 0 20px}.two li{margin-top:6px}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:16px}.two article{padding:16px 18px}.two h3{font-size:20px}.two p{margin-top:4px}}
 </style>
 <section class="band" id="options"><div class="in">
   <h2>Two ways to work with us</h2>
   <div class="two">
-    <article><h3>Build it</h3><p>We set up your page and hand it over.</p><ul><li>Your numbers connected and checked</li><li>One simple page, made for your phone</li><li>A walkthrough so you know how to read it</li></ul></article>
-    <article><h3>Build it and look after it</h3><p>We set it up, then keep it running every month.</p><ul><li>Everything in Build it</li><li>The Monday morning summary</li><li>Heads-ups when something looks off</li><li>Changes as your business changes</li></ul></article>
+    <article><h3>Build it</h3><p>We connect and check your numbers, build your page, and show you how to read it.</p></article>
+    <article><h3>Build it and look after it</h3><p>All of that, plus a Monday morning summary, heads-ups when something looks off, and changes as your business changes.</p></article>
   </div>
 </div></section>
 
 <style>
 #questions{padding-top:0}
 #questions details{border-top:1.5px solid var(--line)}#questions details:last-of-type{border-bottom:1.5px solid var(--line)}
-#questions summary{cursor:pointer;font-weight:600;font-size:20px;padding:20px 0}
+#questions summary{cursor:pointer;font-weight:600;font-size:18px;padding:13px 0}
 #questions details p{padding:0 0 22px;max-width:42em;color:var(--soft)}
-#questions h2{margin-bottom:28px}
+#questions h2{margin-bottom:16px}
 </style>
 <section class="band" id="questions"><div class="in">
   <h2>Questions owners ask</h2>
-  <details open><summary>Do I need to be good with computers?</summary><p>No. If you can open a text message, you can use this.</p></details>
+  <details><summary>Do I need to be good with computers?</summary><p>No. If you can open a text message, you can use this.</p></details>
   <details><summary>What does "BI" mean?</summary><p>Business intelligence. It's the industry's name for turning your numbers into something you can use. You won't need the jargon with us.</p></details>
   <details><summary>What does it cost?</summary><p>It depends on how many places your numbers live. We'll give you a price before any work starts.</p></details>
   <details><summary>Do you use AI?</summary><p>Your page does the math with ordinary formulas. AI can help put the summary into plain English. We'll tell you where it's used before your numbers go anywhere near it.</p></details>
@@ -299,7 +303,7 @@ const draw = b => {
     <p>${d < 0 ? 'Down' : 'Up'} ${usd(Math.abs(d))} from last month, on ${usd(b.sales)} in sales.</p>
     <div class="mon" role="img" aria-label="What you kept each month: ${b.months.map(usd).join(', ')}">${b.months.map((m, i) => `<div>${(m / 1000).toFixed(1)}k<i style="--h:${m / top * 68}%"></i>${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'][i]}</div>`).join('')}</div>
     <details><summary>Where the rest went</summary>${b.costs.map(c => row(c[0], usd(c[1]), c[1] / b.sales * 100)).join('')}${row('What you kept', usd(kept), kept / b.sales * 100, 'k')}</details></div><div>`
-    + tile(x.title, x.short, x.n, `<p>${x.say}</p>` + x.rows.map(([n, a, v], i) => { const [val, note] = x.unit(a, v); return row(n, val, widths[i] / widest * 100, '', note); }).join(''), true)
+    + tile(x.title, x.short, x.n, `<p>${x.say}</p>` + x.rows.map(([n, a, v], i) => { const [val, note] = x.unit(a, v); return row(n, val, widths[i] / widest * 100, '', note); }).join(''))
     + tile('Who owes you', `${usd(sum(b.owed))} from ${b.owed.length} customers`, 1, `<p>Call ${esc(late[0][0])} first.</p>` + b.owed.map(([n, v, l]) => row(n, usd(v), null, '', l > 0 ? l + ' days late' : 'Due in ' + -l + ' days', l > 0 ? 'late' : '')).join(''))
     + tile(b.watch, `Up ${usd(now - prev)} this week`, 2, `<p>${usd(now)} this week, up ${per(now - prev, prev)}% from last week. Here's what drove it:</p>` + b.why.map(w => row(w[0], '+' + usd(w[1]), w[1] / (now - prev) * 100)).join(''))
     + tile('Cash in the bank', `${usd(b.bank)} today`, b.cash, `<p>Bills due in the next two weeks:</p>` + b.bills.map(w => row(w[0], usd(w[1]), null)).join('') + row('Left after bills', usd(b.bank - bills), null, 'k')) + '</div>';
